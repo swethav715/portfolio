@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #eef6fb;     /* light blue background */
+    color: #1f2937;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background-color: #e0f2fe;     /* soft sky blue */
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.role {
+    font-size: 1.05rem;
+    margin: 4px 0;
+}
+
+.interest {
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.location {
+    display: inline-block;
+    padding: 6px 16px;
+    background-color: #bae6fd;
+    color: #075985;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* SECTIONS */
+.section {
+    max-width: 900px;
+    margin: 22px auto;
+    padding: 26px;
+    background-color: #f8fbff;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.section h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+/* CHIPS */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chips span {
+    background-color: #e0f2fe;
+    color: #075985;
+    padding: 7px 16px;
+    border-radius: 18px;
+    font-size: 0.9rem;
+}
+
+/* PROJECTS */
+.project {
+    margin-bottom: 18px;
+}
+
+.project h3 {
+    margin-bottom: 6px;
+    color: #0f172a;
+}
+
+.project a {
+    text-decoration: none;
+    color: #0284c7;
+    font-weight: 500;
+}
+
+/* CONTACT */
+.center {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    margin: 8px;
+    padding: 11px 20px;
+    background-color: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 22px;
+    font-weight: 500;
+}
+
+.btn.outline {
+    background-color: transparent;
+    color: #0284c7;
+    border: 2px solid #0284c7;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
